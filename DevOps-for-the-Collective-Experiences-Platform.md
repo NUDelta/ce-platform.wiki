@@ -7,7 +7,7 @@ Last updated by Kevin: 6/2016.
 # Deployment Tech
 Our primary deployment tool is [mupx](https://github.com/arunoda/meteor-up/tree/mupx). `mupx` bundles up Meteor apps into normal, better performance node apps (e.g. removing unnecessary overhead like file watching) and deploys that to a server of your choice inside a [Docker](https://www.docker.com/) instance. This configuration is controlled through a `mup.json` file in the root of the project directory.
 
-DigitalOcean manages the machine our app is hosted on. If you need to manage the machine settings, you can log into the DigitalOcean control panel with the DTR credentials (ping Haoqi on Slack). Otherwise, you can SSH in with `ssh root@104.131.189.78` once your SSH key has been added to the machine (see below for how to do that; you have to do this).
+Digital Ocean manages the machine our app is hosted on. If you need to manage the machine settings, you can log into the Digital Ocean control panel with the DTR credentials (ping Haoqi on Slack). Otherwise, you can SSH in with `ssh root@104.131.189.78` once your SSH key has been added to the machine (see below for how to do that; you have to do this).
 
 Kevin currently owns the `yo-star.xyz` domain name that the site's deployed at. We don't have a clear DTR policy or shared account for domain names yet (as of 6/2016), so feel free to do whatever. Ping Kevin on Slack if you need to change the records for some reason.
 
@@ -23,6 +23,7 @@ In the future, we'd ideally like to move to the version of `mup` in [development
 # Setup for Newbies
 
 ## Adding SSH Keys
+Refer to this: https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-digitalocean-droplets.
 
 ## mup.json setup
 
@@ -30,5 +31,9 @@ In the future, we'd ideally like to move to the version of `mup` in [development
 You should be able to just deploy via `mupx deploy`. Consult the [mupx documentation](https://github.com/arunoda/meteor-up/tree/mupx) for more info on these commands (e.g. `start`, `stop`, `reconfig`, etc.). Of particular note is `mupx logs`: the `-f` command tails the logs (e.g. lets you just observe it as it grows) and the `--tail=[n]` to retrieve the last n lines.
 
 # Resources
+ * stable `mupx` version: https://github.com/arunoda/meteor-up/tree/mupx
+ * forked `mupx`: https://github.com/aspin/meteor-up/tree/mupx
+ * kadirahq in development `mup`: https://github.com/kadirahq/meteor-up
+ * forked Docker image: https://hub.docker.com/r/aspin/ce-platform/
 
 ## SSL?
