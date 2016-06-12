@@ -31,7 +31,7 @@ You'll need to make a few changes to the commit `mup.json` file. Namely, change 
 Do `git update-index --assume-unchanged mup.json` afterward (ignore any further changes to the `mup.json` file) so teammates don't have to continuously change the path to the project directory ;).
 
 # Deploying
-You should be able to just deploy via `mupx deploy`. Consult the [mupx documentation](https://github.com/arunoda/meteor-up/tree/mupx) for more info on these commands (e.g. `start`, `stop`, `reconfig`, etc.). Of particular note is `mupx logs`: the `-f` command tails the logs (e.g. lets you just observe it as it grows) and the `--tail=[n]` to retrieve the last n lines.
+You should be able to just deploy via `mupx deploy`. Consult the [mupx documentation](https://github.com/arunoda/meteor-up/tree/mupx) for more info on these commands (e.g. `start`, `stop`, `reconfig`, etc.). Of particular note is `mupx logs`: the `-f` argument tails the logs (e.g. lets you just observe it as it grows) and `--tail=[n]` to retrieve the last n lines.
 
 ## SSL
 We're using [Let's Encrypt](https://letsencrypt.org/) for free SSL, because Google Maps has some warnings and unsupported behaviors for non-HTTPS domains. These certificates last for a year, so this'll expire and be insecure every spring. Refer to [this](https://medium.com/@getdrizzle/deploying-meteor-app-with-free-ssl-certificate-mupx-letsencrypt-digital-ocean-7c85d90cc731#.rer82ur2u) for directions on using `letsencrypt` or the [Let's Encrypt Getting Started Guide](https://letsencrypt.org/getting-started/) for usage details. The first link's a bit out of date and you only the details on using the `letsencrypt` client (recently renamed to `certbot` though), but it's still ok.
